@@ -1,0 +1,68 @@
+.main {
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+img {
+    width: 180px;
+    border-radius: 10px;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    color: white;
+    width: 250px;
+    text-align: center;
+}
+.card:hover{
+    transform: scale(1.1);
+    transition: .5s;
+}
+
+.control {
+    display: flex;
+    margin-top: 15px;
+    justify-content: center;
+    gap: 10px;
+}
+
+.conBtn {
+    border-radius: 7px;
+    padding: 5px 10px;
+    cursor: pointer;
+    background: white;
+}
+
+.conInput {
+    width: 40px;
+    text-align: center;
+    border-radius: 7px;
+    background: white;
+}
+.button{
+    background-color: green;
+    border-radius: 5px;
+    color: white;
+}
+.button:hover{
+    background-color: white;
+    color: green;
+    transition: .5s;
+}
+

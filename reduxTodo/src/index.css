@@ -1,0 +1,16 @@
+
+body {
+  margin:100px 0;
+  color: white;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  overflow-x: hidden;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}

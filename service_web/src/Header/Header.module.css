@@ -1,0 +1,31 @@
+.nav {
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-right: 10px;
+  text-decoration: none;
+  list-style-type: none;
+  gap: 10px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    padding-left: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+}
+.links{
+    margin-right: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color: #26de2c;
+    transition: .3s;
+    text-shadow: 0 0 10px #26de2c;
+}

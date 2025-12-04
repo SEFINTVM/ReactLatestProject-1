@@ -1,0 +1,19 @@
+.NavBar{
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+.ListNames{
+    display: flex;
+
+}
+.lis{
+    margin: 0 25px;
+}
+*{
+    color: greenyellow;
+}

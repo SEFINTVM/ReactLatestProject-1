@@ -1,0 +1,56 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0b0b0b;
+  color: white;
+  text-align: center;
+}
+
+.navbar {
+  background: #121212;
+  padding: 15px;
+  font-size: 1.5rem;
+}
+
+.search-bar {
+  margin: 20px;
+  padding: 8px;
+  width: 60%;
+  border-radius: 6px;
+  border: none;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.movie-card {
+  background: #1e1e1e;
+  border-radius: 10px;
+  width: 200px;
+  padding: 10px;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  background: #ff004f;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.wishlist {
+  margin-top: 30px;
+  background: #181818;
+  padding: 15px;
+  border-radius: 10px;
+}

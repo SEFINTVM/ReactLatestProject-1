@@ -1,0 +1,30 @@
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background: black;
+    border-radius: 8px;
+}
+.navlinks{
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+    
+}
+.h{
+    margin-top: 10px;
+    margin-left: 10px;
+    color: orange;
+}
+
+.nlink{
+    text-decoration: none;
+    color: orange;
+    padding-right: 15px;
+    margin-top: 20px;
+}
+.nlink:hover{
+    color: yellow;
+    transition: .5s;
+    text-shadow: 3px 3px 5px orange;
+}

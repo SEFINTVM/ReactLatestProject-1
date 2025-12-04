@@ -1,0 +1,10 @@
+.box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.head2{
+    text-align: center;
+    margin-top: 20px;
+    font-style:italic;
+}
